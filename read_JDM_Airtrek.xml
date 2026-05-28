@@ -1,0 +1,12 @@
+<rom>
+	<romid>
+		<xmlid>read_JDM_Airtrek</xmlid>
+		<make>Mitsubishi</make>
+		<market>JDM</market>
+		<model>Airtrek</model>
+		<submodel>CU2W</submodel>
+		<year>2003</year>
+		<flashmethod>mitsukernelocp</flashmethod>			
+		<memmodel>SH7055</memmodel>
+	</romid>
+</rom>	
